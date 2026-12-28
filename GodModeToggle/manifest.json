@@ -1,0 +1,9 @@
+{
+  "Name": "God Mode Toggle",
+  "Author": "You",
+  "Version": "1.0.0",
+  "Description": "Bat tu (khong mat mau). Bat/tat bang phim F7.",
+  "UniqueID": "You.GodModeToggle",
+  "EntryDll": "GodModeToggle.dll",
+  "MinimumApiVersion": "3.18.0"
+}
